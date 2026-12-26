@@ -1,14 +1,123 @@
 <!doctype html>
-<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>回忆地球 · 隐私政策 | Memory Earth Privacy Policy</title>
-<style>body{max-width:44rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.65 system-ui;color:#182923}a{color:#145c50}h2{margin-top:2rem}</style>
-<main><h1>回忆地球隐私政策</h1><p>更新于 2026 年 11 月 26 日 · <a href="#english">English</a></p>
-<h2>照片和本地记录</h2><p>你可以允许访问所有照片、仅选择部分照片，或拒绝访问。应用读取获准照片的系统标识、拍摄日期和已有坐标，在设备上整理相册。手动回忆、隐藏状态、补充的地点、照片分组和已查询的地名保存在应用数据中。两个引导标记记录你是否看过首开介绍和操作提示。补地点和隐藏只影响应用内的显示。开发者不接收照片或回忆记录，应用没有账号、广告或跟踪服务。</p>
-<h2>何时使用网络</h2><p>首页用随包国界在本机归组。进入地区或“地名整理中”相册时，应用可将待解析坐标交给 Apple 的系统地名服务，获取国家、省市等名称并缓存在本机。选点地图使用 Apple 地图。显示缩略图或浏览照片时，如果原图在 iCloud 照片中，系统可从你的 iCloud 照片载入所需图像。</p>
-<h2>撤回授权和删除</h2><p>在 iPhone 的“设置 → 隐私与安全性 → 照片 → 回忆地球”更改授权范围。失去授权的照片在相册刷新后从应用中消失。手动回忆和地点分配可以保留，供重新授权时使用。要移除本机全部应用记录，请在“设置 → 通用 → iPhone 储存空间 → 回忆地球”选择“删除 App”。系统相册中的照片会保留。</p>
-<p>本政策托管在 GitHub Pages，GitHub 会出于安全目的记录访问者的 IP 地址。隐私问题可通过<a href="https://github.com/Dragon4422x/memory-earth-privacy/issues">政策仓库</a>联系开发者。公开留言请勿附上照片、坐标或其他私人资料。</p>
-<section lang="en" id="english"><h1>Memory Earth Privacy Policy</h1><p>Updated November 26, 2026</p>
-<h2>Photos and local records</h2><p>You can allow full or selected photo access, or decline access. The app reads authorized photos’ system identifiers, capture dates and available coordinates to organize albums on your device. App storage holds journal entries, hidden states, assigned locations, groupings and cached place names. Two preferences remember whether you have seen the introduction and gesture hint. Hiding a memory or assigning a location affects only the app. The developer does not receive your photos or journal. The app has no accounts, advertising or tracking services.</p>
-<h2>Network use</h2><p>The home screen groups photos using country boundaries bundled with the app. Opening a region or the pending-place album can send unresolved coordinates to Apple’s system geocoding service for administrative names. Results are cached locally. The location picker uses Apple Maps. When displaying thumbnails or photos, the system may load images from your iCloud Photos library.</p>
-<h2>Access and deletion</h2><p>Change access in Settings → Privacy &amp; Security → Photos → Memory Earth. Photos outside the authorized selection disappear after refresh. Manual entries and location assignments can remain available for future access. To erase local app records, choose Delete App in Settings → General → iPhone Storage → Memory Earth. Your system photo library is preserved.</p>
-<p>GitHub Pages hosts this policy. GitHub logs visitor IP addresses for security. For privacy questions, contact the developer through the <a href="https://github.com/Dragon4422x/memory-earth-privacy/issues">policy repository</a>. Please keep photos, coordinates and personal details out of public messages.</p></section></main></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Get help with Earth Memo for iPhone, contact the developer and learn how photos, place names and journal entries are handled.">
+<title>Earth Memo · Support &amp; Privacy | 回忆地球 · 帮助与隐私</title>
+<style>
+:root{--paper:#f6f2e9;--ink:#232a24;--pine:#234c40;--soft:#565f58;--edge:#c5c9be;--panel:#fffdf6;--accent:#f1ad49}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.05rem/1.68 system-ui,-apple-system,sans-serif}
+main,header,footer{max-width:46rem;margin:auto;padding-inline:clamp(1.15rem,5vw,2.5rem)}
+header,nav,.brand,footer{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding-block:1.35rem}
+nav{gap:.9rem;font-size:.94rem}nav a,.brand{text-decoration:none}
+.brand{font:bold 1.36rem/1.15 Georgia,serif;gap:.6rem}
+svg{width:2.35rem;height:2.35rem}
+a{color:var(--pine);text-underline-offset:.22em;overflow-wrap:anywhere}
+a:hover{text-decoration:underline;text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--pine);outline-offset:4px}
+section{padding:clamp(2rem,5.5vw,3rem) 0;border-top:1px solid var(--edge)}
+h1,h2,h3{line-height:1.18;text-wrap:balance;margin:0}
+h1,h2{font-family:Georgia,"Times New Roman","Songti SC",serif;font-size:clamp(2.1rem,6vw,3rem);font-weight:500;letter-spacing:-.035em}
+h3{margin:1.7rem 0 .45rem;font-size:1.16rem}
+p{margin:.48rem 0 1rem;text-wrap:pretty}
+.lede{font-size:1.13rem;line-height:1.55;margin-block:1rem 1.45rem}
+.small,footer{font-size:.94rem;color:var(--soft)}
+.kicker{margin:0 0 .8rem;font-size:.78rem;letter-spacing:.12em;font-weight:650;color:var(--pine);text-transform:uppercase}
+details{border-top:1px solid var(--edge)}
+details:last-of-type{border-bottom:1px solid var(--edge)}
+summary{cursor:pointer;padding:.98rem 0;line-height:1.5;font-weight:600}
+summary::marker{color:var(--pine)}
+details p{margin:0 0 1.1rem}
+address{margin:1.75rem 0 .25rem;padding:1.2rem 1.35rem;background:var(--panel);border-radius:1rem;font-style:normal}
+address p{margin:.4rem 0 0}address a{font-weight:600}
+:lang(zh-Hans){line-break:strict}
+section:lang(zh-Hans) h2{letter-spacing:0}
+footer{border-top:1px solid var(--edge);padding-bottom:2.8rem}
+@media(prefers-color-scheme:dark){:root{--paper:#15251f;--panel:#20352d;--pine:#b3deca;--ink:#faf6ec;--soft:#c6d3cc;--edge:#445e53}}
+</style>
+</head>
+<body id="top">
+<header>
+<a class="brand" href="#top">
+<svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+<circle cx="24" cy="24" r="21.5" fill="#234c40" stroke="currentColor"/>
+<g stroke="#f6f2e9" stroke-width="1.5"><circle cx="24" cy="24" r="15"/><ellipse cx="24" cy="24" rx="7" ry="15"/><path d="M9 24h30M12 15.5q12 5 24 0M12 32.5q12-5 24 0"/></g>
+<circle cx="32" cy="17" r="5" fill="#f1ad49" stroke="#234c40" stroke-width="2"/>
+</svg>Earth Memo</a>
+<nav aria-label="Sections"><a href="#support">Support</a><a href="#english">Privacy</a><a href="#zh" lang="zh-Hans">中文</a></nav>
+</header>
+<main>
+<section id="support">
+<p class="kicker">Earth Memo for iPhone</p>
+<h1>How can we help?</h1>
+<p class="lede">Find a missing photo, revisit a place or write down a day you remember without a picture.</p>
+<details open>
+<summary>Why is a photo missing from the globe?</summary>
+<p>Open it in Apple Photos and swipe up to check for a map. Earth Memo needs a saved location and permission to see that photo. If you shared only some photos, open Earth Memo’s settings and choose <strong>Manage Selected Photos</strong>. Check <strong>Hidden Memories</strong> there too. In a city, open <strong>All Photos</strong> and look under <strong>Set Aside</strong> in the menu.</p>
+</details>
+<details><summary>Can I write a memory without giving access to Photos?</summary>
+<p>Yes. Tap <strong>+</strong>, choose <strong>Write a Memory</strong>, enter a title and set the date. Tap <strong>Drop a Pin</strong>, choose a point on land, then tap <strong>Use This Spot</strong> and <strong>Save</strong>.</p></details>
+<details><summary>How do I find an earlier year?</summary>
+<p>Tap a place on the globe, then the center photo. If an earlier photo is available at least two years back, tap <strong>Revisit</strong>. For any available year, open <strong>All Photos</strong> and tap the title at the top.</p></details>
+<details><summary>Why does a place show coordinates or a nearby city?</summary>
+<p>Earth Memo groups nearby locations into city areas. Some places are outside the offline boundaries. To look up an unnamed location using Apple’s service, open the place or use <strong>Retry City Lookup</strong> in Settings. A connection may be needed.</p></details>
+<address>
+<strong>Contact Yunlong Xie</strong><br><a href="mailto:1445335740@qq.com">1445335740@qq.com</a>
+<p class="small">For help, feedback or privacy requests, tell me the iOS version and what happened. Please leave out personal photos, journal text and precise locations.</p>
+</address>
+</section>
+<section id="english">
+<p class="kicker">Earth Memo · Photo Globe</p>
+<h2>Privacy policy</h2>
+<p class="small">Updated December 26, 2026 · <a href="#privacy-zh" lang="zh-Hans">中文隐私政策</a></p>
+<p class="lede">Earth Memo organizes your memories on your iPhone. The developer receives no photos, coordinates or journal entries from the app. There are no accounts, ads, analytics or tracking services.</p>
+<h3>What stays on your iPhone</h3>
+<p>You can allow access to all photos, select a few or decline access. The app reads permitted images and metadata such as photo identifiers, dates, favorites and saved locations. It groups photos and evaluates cover images on your device. It does not follow your movements.</p>
+<p>App storage holds your written entries, pins, photo groupings, visibility choices, cached place names and image assessments. Preferences remember the opening place and recent covers. Earth Memo links to your photo library and does not make an independent photo backup.</p>
+<h3>When Apple services may use a connection</h3>
+<p>The globe and local place index work on device. Opening an unnamed place or retrying city lookup may send unresolved coordinates, including pins you added, to Apple for place names. The pin picker uses Apple Maps. Apple Photos may retrieve pictures stored in iCloud when you open them.</p>
+<h3>Changing access and deleting data</h3>
+<p>On iPhone, go to Settings → Privacy &amp; Security → Photos → Earth Memo. Photos you remove from the authorized selection disappear from the app after a refresh. Written entries, manual locations and hiding preferences may remain so they can be used if you grant access again.</p>
+<p>Hiding memories leaves the originals untouched. Deleting an original from Apple Photos also removes access to it in Earth Memo. To remove all local app records, use Settings → General → iPhone Storage → Earth Memo → Delete App. Your original photo library is unaffected. Save any journal text you want to keep first.</p>
+<h3>Support and this website</h3>
+<p>If you <a href="mailto:1445335740@qq.com">email the developer</a>, your address and the information you send are used to respond to your request. You can request deletion by email. <a href="https://github.com/Dragon4422x/memory-earth-privacy/issues">GitHub issues</a> are public. GitHub Pages <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">logs visitors’ IP addresses for security</a> when you visit this website.</p>
+</section>
+<section lang="zh-Hans" id="zh">
+<p class="kicker">Earth Memo · 回忆地球</p>
+<h2>使用帮助</h2>
+<p class="lede">照片还在手机里，地球上却找不到？先打开系统「照片」，找到那张照片，往上一划，看看有没有地图。</p>
+<details open><summary>照片有位置，为什么还没显示？</summary>
+<p>如果只授权了部分照片，在应用设置里点 <strong>Manage Selected Photos</strong>，确认已选中这张。再看看 <strong>Hidden Memories</strong>。打开城市的 <strong>All Photos</strong>，还可以从菜单里的 <strong>Set Aside</strong> 找回自动收起的照片。</p></details>
+<details><summary>那天没拍照，能记下来吗？</summary>
+<p>点右上角的「+」，选 <strong>Write a Memory</strong>，写个标题，选好日期。点 <strong>Drop a Pin</strong>，在陆地上落个点，再点 <strong>Use This Spot</strong> 和 <strong>Save</strong>。全程可以不授权相册。</p></details>
+<details><summary>怎么翻到同一个地方的往年照片？</summary>
+<p>选一个地点，点中间那张照片。如果有早两年或更久的照片，可以点 <strong>Revisit</strong>。要自己选年份，进入 <strong>All Photos</strong> 后点顶部标题。</p></details>
+<details><summary>怎么显示的是附近城市或一串坐标？</summary>
+<p>一些相邻地点会归到同一个城市圈。离线边界以外的地点可能只显示附近居民点或坐标。打开待命名地点，或在设置里点 <strong>Retry City Lookup</strong>，可以向 Apple 查询地名，可能需要联网。</p></details>
+<address><strong>联系开发者 Yunlong Xie</strong><br><a href="mailto:1445335740@qq.com">1445335740@qq.com</a>
+<p class="small">请写明 iOS 版本、操作步骤和遇到的问题。无需发送私人照片、回忆原文或精确位置。</p></address>
+</section>
+<section lang="zh-Hans" id="privacy-zh">
+<p class="kicker">Earth Memo · 回忆地球</p>
+<h2>隐私政策</h2>
+<p class="small">更新于 2026 年 12 月 26 日 · <a href="#english" lang="en">English</a></p>
+<p class="lede">Earth Memo 在你的 iPhone 上整理回忆。应用不会把照片、坐标或手写内容发给开发者。应用没有账号、广告、分析或跟踪服务。</p>
+<h3>手机里保存了什么</h3>
+<p>你可以授权所有照片，只选几张，也可以拒绝授权。应用读取获准访问的照片及其系统标识、日期、收藏状态和已有位置，在本机进行分组和封面评估。应用不会持续跟踪你的行踪。</p>
+<p>手写回忆、标记地点、照片分组、隐藏偏好、已查到的地名和图像评估记录保存在应用数据中。偏好设置会记住当天推荐的地点和近期封面。应用引用系统相册里的照片，不单独备份原图。</p>
+<h3>什么时候会用到网络</h3>
+<p>地球和离线地名库在手机上运行。打开待命名地点或重试地名查询时，应用可能将待解析的坐标交给 Apple 查询地名，包括你手动标记的位置。地图选点使用 Apple 地图。打开存储在 iCloud 的照片时，系统可能需要联网读取图像。</p>
+<h3>更改授权和删除记录</h3>
+<p>在 iPhone 的「设置 → 隐私与安全性 → 照片 → Earth Memo」里调整授权。刷新后，应用不再显示失去授权的照片。手写回忆、手动分配的地点和隐藏偏好可能保留，以便以后重新授权时继续使用。</p>
+<p>隐藏回忆不会删除原图。从系统相册删除原图后，应用也无法继续读取它。要清除本机全部应用记录，可在「设置 → 通用 → iPhone 储存空间 → Earth Memo」里选择「删除 App」。系统相册里的原图会保留。删除前请先另存需要保留的手写内容。</p>
+<h3>联系和网站访问</h3>
+<p>如果你<a href="mailto:1445335740@qq.com">发邮件给开发者</a>，邮件地址和主动提供的内容会用于回复你的请求。你也可以邮件申请删除这些信息。<a href="https://github.com/Dragon4422x/memory-earth-privacy/issues">GitHub 留言</a>是公开的。访问本网页时，GitHub Pages 会出于安全目的<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">记录访问者的 IP 地址</a>。</p>
+</section>
+</main>
+<footer><span>© 2026 Yunlong Xie</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
